@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Cloud backup configuration -->
+    <cloud-backup>
+        <!-- Include essential app data -->
+        <include domain="file" path="." />
+        <include domain="database" path="." />
+        <include domain="sharedpref" path="." />
+
+        <!-- Exclude cache directories -->
+        <exclude domain="cache" path="." />
+        <exclude domain="external-cache" path="." />
+    </cloud-backup>
+
+    <!-- Device-to-device transfer configuration -->
+    <device-transfer>
+        <!-- Include essential app data -->
+        <include domain="file" path="." />
+        <include domain="database" path="." />
+        <include domain="sharedpref" path="." />
+
+        <!-- Exclude cache directories -->
+        <exclude domain="cache" path="." />
+        <exclude domain="external-cache" path="." />
+    </device-transfer>
+</data-extraction-rules>

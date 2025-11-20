@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "634942996941",
+    "firebase_url": "https://aahar-app-5facb-default-rtdb.firebaseio.com",
+    "project_id": "aahar-app-5facb",
+    "storage_bucket": "aahar-app-5facb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634942996941:android:37df9b4c9c4d8584a20484",
+        "android_client_info": {
+          "package_name": "com.example.aahar_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "634942996941-24rtauljefuibomjul6oe7etvkquuf6p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpkVgpFj8K56wmzJfMA4iJvLNv3kBVyoE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "634942996941-24rtauljefuibomjul6oe7etvkquuf6p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
